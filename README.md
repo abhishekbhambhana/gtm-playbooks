@@ -36,4 +36,4 @@ Templates you can copy: [ICP worksheet](templates/icp-worksheet.md), [email sequ
 
 Found something that works better? Open an issue with what you tried and the numbers you saw.
 
-CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishek-growth-dev). More at [upgrowthdesk.com](https://upgrowthdesk.com).
+CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishekbhambhana). More at [upgrowthdesk.com](https://upgrowthdesk.com).
