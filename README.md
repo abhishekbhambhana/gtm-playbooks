@@ -1,5 +1,7 @@
 # gtm-playbooks
 
+[![links](https://github.com/abhishekbhambhana/gtm-playbooks/actions/workflows/links.yml/badge.svg)](https://github.com/abhishekbhambhana/gtm-playbooks/actions/workflows/links.yml) [![CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2F6A3A)](LICENSE) [![release](https://img.shields.io/github/v/release/abhishekbhambhana/gtm-playbooks?color=2F6A3A)](https://github.com/abhishekbhambhana/gtm-playbooks/releases)
+
 Outbound go-to-market for IT services and early SaaS, from the first ICP sheet to the weekly numbers.
 
 I used these playbooks to build outbound for five startups as a fractional head of sales. Leads rose by about half, sales cycles got 30 to 45% shorter, and one company grew revenue 5x. They are written for founders and first sales hires who have no SDR team and need meetings this month.
