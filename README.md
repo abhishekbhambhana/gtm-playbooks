@@ -16,6 +16,7 @@ I used these playbooks to build outbound for five startups as a fractional head 
 | 04 | [Discovery call](playbooks/04-discovery-call.md) | You get meetings but they don't turn into proposals |
 | 05 | [Weekly scorecard](playbooks/05-weekly-scorecard.md) | You can't tell which part of the funnel is broken |
 | 06 | [Upwork as a channel](playbooks/06-upwork-channel.md) | You sell services and want inbound from Upwork |
+| 07 | [Objections](playbooks/07-objections.md) | Good calls stall on price, timing or "send me some information" |
 
 Templates you can copy: [ICP worksheet](templates/icp-worksheet.md), [email sequence](templates/email-sequence.md), [call notes](templates/call-notes.md).
 
